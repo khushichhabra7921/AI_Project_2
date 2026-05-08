@@ -1,0 +1,7 @@
+{
+    "model": "bilstm_attention",
+    "RMSE": 20.126955032348633,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}

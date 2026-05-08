@@ -1,0 +1,7 @@
+{
+    "model": "tcn",
+    "RMSE": 19.628864288330078,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}

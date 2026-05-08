@@ -1,0 +1,7 @@
+{
+    "model": "bigru",
+    "RMSE": 16.868141174316406,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}

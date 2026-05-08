@@ -1,0 +1,7 @@
+{
+    "model": "cnn_bilstm",
+    "RMSE": 18.518821716308594,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}

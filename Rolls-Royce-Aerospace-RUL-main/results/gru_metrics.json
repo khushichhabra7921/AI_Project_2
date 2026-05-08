@@ -1,0 +1,7 @@
+{
+    "model": "gru",
+    "RMSE": 16.988479614257812,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}

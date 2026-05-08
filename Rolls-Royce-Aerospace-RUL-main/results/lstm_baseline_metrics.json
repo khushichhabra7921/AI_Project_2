@@ -1,0 +1,7 @@
+{
+    "model": "lstm_baseline",
+    "RMSE": 17.357135772705078,
+    "window": 30,
+    "features": 17,
+    "epochs": 50
+}

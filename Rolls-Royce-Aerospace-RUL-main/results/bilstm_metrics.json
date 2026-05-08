@@ -1,0 +1,7 @@
+{
+    "model": "bilstm",
+    "RMSE": 17.902212142944336,
+    "window": 30,
+    "features": 17,
+    "epochs": 30
+}
